@@ -9,4 +9,10 @@ Route::get('/', function () {
 // Halaman About
 Route::get('/about', function () {
     return view('about');
-})->name('about');
+});
+Route::get('/profil', function () {
+    return view('profil');
+});
+Route::get('/detail', function () {
+    return view('layouts.detail');
+});
