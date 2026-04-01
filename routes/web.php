@@ -1,18 +1,12 @@
 <?php
 
 use Illuminate\Support\Facades\Route;
+use App\Http\Controllers\PageController;
+// Route::get('/', function () {
+//     return view('welcome');
+// });
 
-Route::get('/', function () {
-    return view('welcome');
-});
-
-// Halaman About
-Route::get('/about', function () {
-    return view('about');
-});
-Route::get('/profil', function () {
-    return view('profil');
-});
-Route::get('/detail', function () {
-    return view('layouts.detail');
-});
+Route::get('/', [PageController::class, 'home'])->name('home');
+Route::get('/about', [PageController::class, 'about'])->name('about');
+Route::get('/profile', [PageController::class, 'profile'])->name('profile');
+Route::get('/contact', [PageController::class, 'contact'])->name('contact');

@@ -1,25 +1,34 @@
-{{-- resources/views/layouts/app.blade.php --}}
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" class="scroll-smooth">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>@yield('title', 'Laravel App')</title>
-    <link href="https://cdn.jsdelivr.net/npm/tailwindcss@3.3.2/dist/tailwind.min.css" rel="stylesheet">
+    <title>Lavirix - @yield('title')</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Sora:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <style>
+        body { font-family: 'Sora', sans-serif; }
+        .bg-glow {
+            background: radial-gradient(circle at 50% -20%, #1e3a8a 0%, #09090b 50%);
+        }
+        .glass-card {
+            background: rgba(24, 24, 27, 0.6);
+            backdrop-filter: blur(12px);
+            border: 1px solid rgba(63, 63, 70, 0.4);
+        }
+    </style>
 </head>
-<body class="bg-gray-100 text-gray-800 font-sans">
-    <header class="bg-white shadow py-4 mb-8">
-        <div class="max-w-6xl mx-auto px-4">
-            <h1 class="text-xl font-bold">My Laravel App</h1>
-        </div>
-    </header>
+<body class="bg-zinc-950 text-zinc-200 bg-glow min-h-screen">
+
+    @include('partials.navbar')
 
     <main>
         @yield('content')
     </main>
 
-    <footer class="bg-white shadow py-4 mt-12 text-center text-gray-500 text-sm">
-        &copy; {{ date('Y') }} My Laravel App. All rights reserved.
+    <footer class="py-12 border-t border-zinc-800 text-center">
+        <p class="text-zinc-500 text-sm italic">&copy; 2026 Lavirix Creative. Built for the future.</p>
     </footer>
+
 </body>
 </html>
