@@ -6,6 +6,7 @@
     <title>Lavirix - @yield('title')</title>
     <script src="https://cdn.tailwindcss.com"></script>
     <link href="https://fonts.googleapis.com/css2?family=Sora:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <script defer src="https://unpkg.com/alpinejs@3.x.x/dist/cdn.min.min.js"></script>
     <style>
         body { font-family: 'Sora', sans-serif; }
         .bg-glow {

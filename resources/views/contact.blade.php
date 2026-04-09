@@ -1,10 +1,10 @@
 @extends('layouts.app')
-@section('title', 'Connect')
+@section('title', 'Konsultasi & Kontak')
 
 @section('content')
 <section class="pt-40 pb-20 px-6 max-w-4xl mx-auto">
     <div class="text-center mb-16">
-        <h1 class="text-5xl font-bold mb-4">Let's build together.</h1>
+        <h1 class="text-5xl font-bold mb-4">Ada pertanyaan seputar glaukoma?</h1>
         <p class="text-zinc-500 italic">Tinggalkan pesan, kami akan merespon dalam waktu kurang dari 24 jam.</p>
     </div>
 
@@ -20,14 +20,19 @@
                     <input type="email" placeholder="john@example.com" class="w-full bg-zinc-900/50 border border-zinc-800 rounded-2xl px-6 py-4 focus:outline-none focus:ring-2 focus:ring-blue-500/50 transition-all text-sm">
                 </div>
             </div>
+
+            <div class="space-y-2">
+                <label class="text-xs font-bold text-zinc-600 uppercase tracking-widest ml-1">Subjek</label>
+                <input type="text" placeholder="Misal: Hasil deteksi saya, Cara penggunaan, dll." class="w-full bg-zinc-900/50 border border-zinc-800 rounded-2xl px-6 py-4 focus:outline-none focus:ring-2 focus:ring-blue-500/50 transition-all text-sm">
+            </div>
             
             <div class="space-y-2">
                 <label class="text-xs font-bold text-zinc-600 uppercase tracking-widest ml-1">Pesan Anda</label>
-                <textarea rows="6" placeholder="Beri tahu kami tentang ide gila Anda..." class="w-full bg-zinc-900/50 border border-zinc-800 rounded-2xl px-6 py-4 focus:outline-none focus:ring-2 focus:ring-blue-500/50 transition-all text-sm"></textarea>
+                <textarea rows="6" placeholder="Ceritakan pertanyaan atau kendala Anda terkait deteksi glaukoma..." class="w-full bg-zinc-900/50 border border-zinc-800 rounded-2xl px-6 py-4 focus:outline-none focus:ring-2 focus:ring-blue-500/50 transition-all text-sm"></textarea>
             </div>
 
             <button class="w-full bg-white text-zinc-950 py-5 rounded-2xl font-bold text-lg hover:bg-blue-50 transition active:scale-[0.98] shadow-lg shadow-white/5">
-                Kirim Sekarang
+                Kirim Pesan
             </button>
         </form>
     </div>
